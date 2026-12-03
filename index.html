@@ -20,13 +20,14 @@
 <p>Smooze ("the app", "we") is a friendly alarm app made in India. This page explains what information the app uses, why, and what choices you have. We keep as little as possible.</p>
 
 <h2>1. Without signing in</h2>
-<p>You can use all alarm features as a guest. In guest mode your alarms, coins, streak, tasks, habits, mood, sleep log, report history and chosen photos or songs stay <b>only on your phone</b>. Nothing about you is stored on our server.</p>
+<p>You can use all alarm features as a guest. In guest mode your alarms, coins, streak, tasks, habits, mood, sleep log, report history, study minutes, sleep-sound choices and chosen photos or songs stay <b>only on your phone</b>. Nothing about you is stored on our server.</p>
 
 <h2>2. If you sign in with Google</h2>
 <p>Signing in is optional and is needed only for the Friends features (friends, chat, group alarms, Friend Voice Alarms, Tic-Tac-Toe, invites). When you sign in we use Google Sign-In through Firebase Authentication and store on our server (Google Firebase / Cloud Firestore, Mumbai region):</p>
 <ul>
   <li>Your name and profile photo link from your Google account, and your Smooze ID</li>
   <li>Your current streak and your latest wake-up time (so friends can see them)</li>
+  <li>While a Study round is running, the time it ends (so friends can see "Studying"); it is cleared when the round ends</li>
   <li>Your friends list, friend requests and people you block</li>
   <li>Group alarms you create or join (name, time, days, members) and who is up today</li>
   <li>Chat messages you send. Messages are hidden after 48 hours and deleted from the server after about 24 hours by the app.</li>
@@ -35,7 +36,7 @@
   <li>Invite (referral) records: who invited you, and a one-way code for your phone so one phone can use only one invite</li>
   <li>Reports you send about other users (reason and a short sample of the message)</li>
 </ul>
-<p>Your email address is used by Google to sign you in; it is not shown to other users. Friends can see only your name, photo, Smooze ID, streak and wake-up time.</p>
+<p>Your email address is used by Google to sign you in; it is not shown to other users. Friends can see only your name, photo, Smooze ID, streak, wake-up time and whether you are studying right now.</p>
 
 <h2>3. Location and weather</h2>
 <p>If you turn on weather, the app uses your <b>approximate</b> location (or a city you type). Only rounded coordinates are sent to <a href="https://api.met.no/">MET Norway</a>, a free public weather service, to get the forecast. We do not store your location on our server.</p>
@@ -59,7 +60,7 @@
 <p>In the app open <b>Me → Settings → Delete my account</b>. This removes your Smooze ID, profile, friends and groups from our server. Data on your phone is removed when you uninstall the app. You can also email us to ask for deletion.</p>
 
 <h2>9. Children</h2>
-<p>Smooze is not meant for children under 13. If you believe a child has given us data, contact us and we will delete it.</p>
+<p>Smooze is not meant for children under 13. The Friends features (Google sign-in, Smooze ID, friends, group alarms, chat and Friend Voice Alarms) are only for people 18 and older: before signing in, the app shows what we collect and asks you to confirm you are 18 or older and agree to this policy. Everyone can use all alarm features without signing in. If you believe a child has given us data, contact us and we will delete it.</p>
 
 <h2>10. Changes</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
